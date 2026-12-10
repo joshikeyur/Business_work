@@ -3,7 +3,7 @@
 
 # Hi, I'm Keyur Joshi 👋
 
-### Business administration student @Parul University🎓PU’28  | Business Operations | Business Problem-Solving | Google Workspace |AI & Technology | Odoo online |
+### Business administration student @Parul University🎓PU’29  | Business Operations | Business Problem-Solving | Google Workspace |AI & Technology | Odoo online |
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keyur-joshi-work/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joshikey.work@gmail.com)
@@ -33,7 +33,7 @@ This experience introduced me to the practical side of business, including custo
 ## 🎓 Education
 
 **Bachelor of Business Administration (BBA)**  
-Parul University | 2025–2028
+Parul University | 2026–2029
 
 ## 🧰 Tools & Areas I'm Learning
 
